@@ -17,17 +17,17 @@ QUALIFIED_GPUS = [1200, 4800, 14000, 34000, 70000]  # available each planning ye
 PRICE = [3.20, 3.05, 2.90, 2.75, 2.65]  # weighted invoice per GPU-hour
 MAKER_GMV_SHARE = [0, 0, 0.05, 0.10, 0.15]
 PLATFORM_ADOPTION = [0, 0.20, 0.30, 0.35, 0.40]
-FTE_TECH = [12, 24, 38, 55, 72]
-FTE_COMMERCIAL = [5, 11, 20, 32, 47]
-FTE_RISK_GA = [3, 7, 14, 23, 32]
+FTE_TECH = [13, 27, 43, 62, 80]
+FTE_COMMERCIAL = [7, 16, 28, 42, 58]
+FTE_RISK_GA = [4, 10, 18, 28, 38]
 TECH_COST = 250000
 COMMERCIAL_COST = 220000
 RISK_GA_COST = 210000
 # Fixed non-payroll budgets, millions. Excludes variable job delivery.
-LAB_CLOUD = [0.8, 1.2, 2, 2.8, 3.5]
-SECURITY_LEGAL = [1, 1.7, 2.3, 3, 4]
-SALES_ENABLEMENT = [0.6, 1.2, 2.5, 4, 6]
-GENERAL = [0.6, 1.1, 1.7, 2.5, 3.3]
+LAB_CLOUD = [0.9, 1.5, 2.4, 3.2, 4]
+SECURITY_LEGAL = [1.6, 2.8, 3.6, 4.4, 5.4]
+SALES_ENABLEMENT = [0.8, 1.8, 3.3, 5, 7]
+GENERAL = [0.8, 1.6, 2.4, 3.3, 4.2]
 IMPLEMENTATION_CAPEX = [0.3, 0.5, 0.8, 1, 1.3]
 M = 1_000_000
 
