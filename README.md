@@ -4,10 +4,11 @@
 
 Switchboard is an Australian-founded AI compute marketplace, starting with local procurement and verified capacity delivery, expanding across selected APAC markets and entering the US after establishing repeatable execution.
 
-1. [Investment thesis](docs/investment-thesis.md)
-2. [Investor business plan](docs/investor-business-plan.md)
-3. [Australia-first financial plan](docs/apac-financial-model.md) and [reproducible model](docs/apac_financial_model.py)
-4. [APAC evidence](docs/apac-evidence.md) and [competitive assessment](docs/competitive-assessment.md)
+1. [Shareable investor memorandum](docs/investor-memorandum.md) and [investor critique](docs/investor-review.md)
+2. [Investment thesis](docs/investment-thesis.md)
+3. [Investor business plan](docs/investor-business-plan.md)
+4. [Australia-first financial plan](docs/apac-financial-model.md) and [reproducible model](docs/apac_financial_model.py)
+5. [APAC evidence](docs/apac-evidence.md) and [competitive assessment](docs/competitive-assessment.md)
 
 The new agency-only forecast proposes $70m staged equity and excludes principal inventory, funded guarantees, lending and owned infrastructure. The earlier plans and spreadsheet below describe previous strategies and are retained as historical material. They do not represent the current geography, business model or funding case.
 
