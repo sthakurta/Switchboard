@@ -2,7 +2,8 @@
 
 ## Investment memorandum
 
-**Australia-first AI compute marketplace**  
+**Australia-first AI compute marketplace**
+
 Investor discussion draft · 4 December 2026 · USD unless indicated
 
 Switchboard is a proposed marketplace that helps organizations source and use AI compute from qualified providers. A buyer specifies the workload, location, cluster configuration and time window. Switchboard seeks comparable binding offers, coordinates the reservation, verifies the agreed cluster and reconciles delivery against the contract. It will begin in Australia, expand into selected Asia-Pacific markets and enter the United States after establishing repeatable local execution.
