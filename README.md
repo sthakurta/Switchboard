@@ -1,5 +1,20 @@
 # Switchboard
 
+**Current investor materials · 4 December 2026**
+
+Switchboard is an Australian-founded AI compute marketplace, starting with local procurement and verified capacity delivery, expanding across selected APAC markets and entering the US after establishing repeatable execution.
+
+1. [Investment thesis](docs/investment-thesis.md)
+2. [Investor business plan](docs/investor-business-plan.md)
+3. [Australia-first financial plan](docs/apac-financial-model.md) and [reproducible model](docs/apac_financial_model.py)
+4. [APAC evidence](docs/apac-evidence.md) and [competitive assessment](docs/competitive-assessment.md)
+
+The new agency-only forecast proposes $70m staged equity and excludes principal inventory, funded guarantees, lending and owned infrastructure. The earlier plans and spreadsheet below describe previous strategies and are retained as historical material. They do not represent the current geography, business model or funding case.
+
+## Earlier planning materials
+
+# Switchboard
+
 **Business plan and product specification · revised 3 December 2026**
 
 Switchboard would help AI teams buy a connected accelerator cluster that is ready at a contracted time, compare qualified suppliers and pay for verified delivery. It acts as the buyer's procurement agent and does not run a trading venue, publish a price index or offer derivatives. Start with US independent cloud operators and buyers running portable batch jobs, open Europe within the first year and Asia-Pacific in the second. Earn an agency fee on completed reservations. Add a separately governed market-making desk once actual order flow shows where a firm bid or offer earns enough to justify inventory risk.
